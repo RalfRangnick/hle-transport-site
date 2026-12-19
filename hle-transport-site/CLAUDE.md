@@ -10,8 +10,17 @@ Purpose: rank when ship agents, ship owners and ship management companies search
 - Main site https://www.hlemarine.sg/ (Wix); LinkedIn https://www.linkedin.com/company/hlemarine
 - Never invent ratings, reviews, certifications, prices, fleet sizes, sustainability numbers or client names. If unsure, leave it out and ask.
 
+## Credentials (confirmed by the owner, Dec 2026)
+- Authorised Crew Change Transport Pass Holder for PSA (confirm exact official wording and issuing body before using it anywhere new)
+- Supporting Sponsor (Transport), Singapore Maritime Week
+- Member, Singapore Shipping Association (SSA)
+- Footer line: "HLE Marine Transport. Part of HLE Marine's services."
+- Header menu is a single "Request a quote" button while the site is one page. Add navigation only when there are more pages.
+
 ## Brand assets
-- Logos and share image are in /images (hle-logo.webp, ssa-logo.webp, og-image.jpg). Use only these; do not recreate or alter the logos.
+- Logos and share image are in /images (hle-logo.webp, ssa-logo.webp, og-image.jpg). Use only these; do not recreate or alter the logos. Third-party logos (PSA, SSA, Singapore Maritime Week) must stay unaltered.
+- hero-crew-van.webp and port-crew-van.webp look like AI-generated illustrations: never caption them as HLE's own vehicles, staff or operations. Replace with real photos when available.
+- Do not publish images showing identifiable people, passenger names or other companies' branding without the owner's confirmation.
 
 ## Checklist before every commit
 1. Every page: exactly one H1, unique <title> (under ~60 chars), unique meta description (under ~160), canonical URL on transport.hlemarine.sg, lang="en-SG".
