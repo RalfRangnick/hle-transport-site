@@ -4,11 +4,14 @@ Site: https://transport.hlemarine.sg/ (static HTML, hosted on Cloudflare Pages, 
 Purpose: rank when ship agents, ship owners and ship management companies search for crew change / seafarer transport in Singapore, including PSA terminals (Tuas, Pasir Panjang, Tanjong Pagar, Keppel, Brani). HLE Marine is NOT a ship agent and does not offer husbandry.
 
 ## Facts you may use (confirmed by the owner)
-- Legal name HLE PTE. LTD.; brand HLE Marine; serving seafarers in Singapore since 2003
+- Legal name HLE PTE. LTD.; brand HLE Marine; serving seafarers in Singapore since 2003; member of the Singapore Shipping Association (SSA)
 - 10 Kaki Bukit Ave 4, #07-72 Premier@Kaki Bukit, Singapore 415874
 - Phone / WhatsApp +65 8447 9283; email enquiries@huilongenterprise.sg (confirm before changing)
-- Main site https://www.hlemarine.sg/ (Wix); LinkedIn https://sg.linkedin.com/company/hui-long-enterprise
+- Main site https://www.hlemarine.sg/ (Wix); LinkedIn https://www.linkedin.com/company/hlemarine
 - Never invent ratings, reviews, certifications, prices, fleet sizes, sustainability numbers or client names. If unsure, leave it out and ask.
+
+## Brand assets
+- Logos and share image are in /images (hle-logo.webp, ssa-logo.webp, og-image.jpg). Use only these; do not recreate or alter the logos.
 
 ## Checklist before every commit
 1. Every page: exactly one H1, unique <title> (under ~60 chars), unique meta description (under ~160), canonical URL on transport.hlemarine.sg, lang="en-SG".

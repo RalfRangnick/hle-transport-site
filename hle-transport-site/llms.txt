@@ -1,6 +1,6 @@
 # HLE Marine: crew change and seafarer transport, Singapore
 
-> HLE Marine provides seafarer transport and a rest lounge in Singapore for ship agents, ship owners and ship management companies. It is not a ship agent. Serving seafarers in Singapore since 2003.
+> HLE Marine provides seafarer transport and a rest lounge in Singapore for ship agents, ship owners and ship management companies. It is not a ship agent. Serving seafarers in Singapore since 2003. Member of the Singapore Shipping Association (SSA).
 
 ## Services
 - Arrival and departure assistance
@@ -18,3 +18,4 @@
 - Main site: https://www.hlemarine.sg/
 - Marine Lounge: https://www.hlemarine.sg/marine-lounge
 - Blog: https://www.hlemarine.sg/blog
+- LinkedIn: https://www.linkedin.com/company/hlemarine
