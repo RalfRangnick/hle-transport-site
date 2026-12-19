@@ -1,0 +1,23 @@
+# HLE Marine transport site: rules for the AI maintaining this repo
+
+Site: https://transport.hlemarine.sg/ (static HTML, hosted on Cloudflare Pages, deploys from `main`).
+Purpose: rank when ship agents, ship owners and ship management companies search for crew change / seafarer transport in Singapore, including PSA terminals (Tuas, Pasir Panjang, Tanjong Pagar, Keppel, Brani). HLE Marine is NOT a ship agent and does not offer husbandry.
+
+## Facts you may use (confirmed by the owner)
+- Legal name HLE PTE. LTD.; brand HLE Marine; serving seafarers in Singapore since 2003
+- 10 Kaki Bukit Ave 4, #07-72 Premier@Kaki Bukit, Singapore 415874
+- Phone / WhatsApp +65 8447 9283; email enquiries@huilongenterprise.sg (confirm before changing)
+- Main site https://www.hlemarine.sg/ (Wix); LinkedIn https://sg.linkedin.com/company/hui-long-enterprise
+- Never invent ratings, reviews, certifications, prices, fleet sizes, sustainability numbers or client names. If unsure, leave it out and ask.
+
+## Checklist before every commit
+1. Every page: exactly one H1, unique <title> (under ~60 chars), unique meta description (under ~160), canonical URL on transport.hlemarine.sg, lang="en-SG".
+2. JSON-LD parses as valid JSON and matches visible page text (FAQ answers in schema must equal the FAQ on the page).
+3. All images have descriptive alt text and are WebP/compressed, with width and height set.
+4. Every new page is added to sitemap.xml (with lastmod) and linked from the home page or nav.
+5. No broken internal links; external links to hlemarine.sg are intentional.
+6. Keep pages server-rendered plain HTML; no content that needs JavaScript to appear.
+7. Do not add 404 or thank-you pages to the sitemap.
+
+## Planned pages (add as content is confirmed)
+/crew-change-psa-terminals/, /airport-seafarer-transfers/, /faq/, /contact/, and one page per terminal if there is enough real content.
