@@ -6,7 +6,7 @@ Purpose: rank when ship agents, ship owners and ship management companies search
 ## Facts you may use (confirmed by the owner)
 - Legal name HLE PTE. LTD.; brand HLE Marine; serving seafarers in Singapore since 2003; member of the Singapore Shipping Association (SSA)
 - 10 Kaki Bukit Ave 4, #07-72 Premier@Kaki Bukit, Singapore 415874
-- Phone / WhatsApp +65 8447 9283; email enquiries@huilongenterprise.sg (confirm before changing)
+- Phone / WhatsApp +65 8447 9283; email enquiries@hlemarine.sg (changed from enquiries@huilongenterprise.sg by the owner, Dec 2026)
 - Main site https://www.hlemarine.sg/ (Wix); LinkedIn https://www.linkedin.com/company/hlemarine
 - Never invent ratings, reviews, certifications, prices, fleet sizes, sustainability numbers or client names. If unsure, leave it out and ask.
 
