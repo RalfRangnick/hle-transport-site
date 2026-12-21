@@ -15,6 +15,7 @@
 - Sea crew immigration clearance with the Immigration & Checkpoints Authority (ICA) is arranged by the ship agent; HLE Marine provides the transport.
 
 ## Pages
+- Services (arrival and departure assistance, point-to-point, hourly charter, specialised movements, PSA terminal access, FAQ): https://transport.hlemarine.sg/services/
 - Crew change guide for ship agents: https://transport.hlemarine.sg/resources/
 - Driver careers: https://transport.hlemarine.sg/careers/
 
@@ -22,6 +23,10 @@
 - WhatsApp / phone: +65 8447 9283
 - Email: enquiries@hlemarine.sg
 - Address: 10 Kaki Bukit Ave 4, #07-72 Premier@Kaki Bukit, Singapore 415874
+
+## Videos
+- HLE OMS tutorial: https://www.youtube.com/watch?v=eBH2nviouvs
+- HLE OMS mobile app walkthrough: https://www.youtube.com/watch?v=zHoEV3yliRo
 
 ## Links
 - Main site: https://www.hlemarine.sg/

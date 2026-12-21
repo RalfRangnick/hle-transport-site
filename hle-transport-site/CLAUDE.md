@@ -33,3 +33,7 @@ Purpose: rank when ship agents, ship owners and ship management companies search
 
 ## Planned pages (add as content is confirmed)
 /crew-change-psa-terminals/, /airport-seafarer-transfers/, /faq/, /contact/, and one page per terminal if there is enough real content.
+
+## Pages added Dec 2026
+- /services/ (content restated in our own words from hlemarine.sg/marine-transport), /resources/, /careers/. Videos: YouTube eBH2nviouvs (OMS tutorial) and zHoEV3yliRo (OMS mobile app walkthrough), loaded on click via youtube-nocookie.
+- Do not add VideoObject schema without the real upload dates. Do not describe carbon figures as certified. Say "since 2003", not "17 years".

@@ -11,7 +11,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" as="image" href="images/hero-crew-van.webp" fetchpriority="high">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="HLE Marine">
@@ -214,7 +214,7 @@
   <header class="site-header" id="top">
     <div class="wrap bar">
       <a class="brand" href="/" aria-label="HLE Marine seafarer transport, home"><img src="images/hle-logo.webp" width="88" height="44" alt="HLE Marine logo"></a>
-      <nav class="nav" aria-label="Main"><a class="l" href="/resources/">Resources</a><a class="l" href="/careers/">Careers</a><a class="btn small" href="https://www.hlemarine.sg/contact?utm_source=transport-site&utm_medium=referral&utm_campaign=nav_quote"><span class="xs">Request a </span>quote</a></nav>
+      <nav class="nav" aria-label="Main"><div class="dl"><a class="l" href="/services/">Services</a><a class="l" href="/resources/">Resources</a><a class="l" href="/careers/">Careers</a></div><details class="mm"><summary>Menu</summary><div class="dd"><a class="" href="/services/">Services</a><a class="" href="/resources/">Resources</a><a class="" href="/careers/">Careers</a></div></details><a class="btn small" href="https://www.hlemarine.sg/contact?utm_source=transport-site&utm_medium=referral&utm_campaign=nav_quote"><span class="xs">Request a </span>quote</a></nav>
     </div>
   </header>
 
@@ -251,6 +251,7 @@
         <article class="fcard rv" style="--d:.16s"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></span><h3>Book and follow in HLE OMS</h3><p>Request a movement in a few fields, then follow it as it moves from pending to finished.</p><a class="more" href="#oms">See the app <span>&rarr;</span></a></article>
         <article class="fcard rv" style="--d:.24s"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><h3>Specialised movements</h3><p>Hourly chartered vehicles, large groups, urgent changes, shore leave, VIP and medical movements.</p><a class="more" href="https://www.hlemarine.sg/contact?utm_source=transport-site&utm_medium=referral&utm_campaign=services_quote">Ask about your case <span>&rarr;</span></a></article>
       </div>
+      <p class="cta-row rv"><a class="btn ghost-dark" href="/services/">See all services &rarr;</a></p>
     </section>
 
     <section id="how" class="soft section">
@@ -295,6 +296,15 @@
           <img class="shot-tablet" src="images/oms-tablet.webp" width="640" height="804" alt="HLE OMS booking form on a tablet with customer, vessel, pickup date and time, crew movement and pickup and destination fields" loading="lazy">
           <img class="shot-phone" src="images/oms-phone.webp" width="520" height="1071" alt="HLE OMS Create Trip screen on a phone with vessel, agent, pickup date and time, pickup and drop-off fields" loading="lazy">
         </div>
+      </div>
+    </section>
+
+    <section id="videos" class="soft section">
+      <div class="wrap">
+        <p class="eyebrow rv">See it working</p>
+        <h2 class="rv">Watch HLE OMS in action</h2>
+        <p class="intro rv">Two short walkthroughs of the HLE order management system and the mobile app.</p>
+        <div class="videos"><figure class="vid rv"><button class="vplay" type="button" data-yt="eBH2nviouvs" aria-label="Play video: Hui Long Enterprise - Order Management System Tutorial"><img src="https://i.ytimg.com/vi/eBH2nviouvs/hqdefault.jpg" width="480" height="360" alt="Video thumbnail: Hui Long Enterprise - Order Management System Tutorial" loading="lazy"><span class="pb" aria-hidden="true"></span></button><figcaption><strong>Hui Long Enterprise - Order Management System Tutorial</strong><span>A walkthrough of the HLE order management system for booking and managing crew transport.</span><a href="https://www.youtube.com/watch?v=eBH2nviouvs" rel="noopener">Watch on YouTube</a></figcaption></figure><figure class="vid rv"><button class="vplay" type="button" data-yt="zHoEV3yliRo" aria-label="Play video: HLE OMS Mobile App Walkthrough | Create, Manage &amp; Track Orders"><img src="https://i.ytimg.com/vi/zHoEV3yliRo/hqdefault.jpg" width="480" height="360" alt="Video thumbnail: HLE OMS Mobile App Walkthrough | Create, Manage &amp; Track Orders" loading="lazy"><span class="pb" aria-hidden="true"></span></button><figcaption><strong>HLE OMS Mobile App Walkthrough | Create, Manage &amp; Track Orders</strong><span>How to create, manage and track orders in the HLE OMS mobile app.</span><a href="https://www.youtube.com/watch?v=zHoEV3yliRo" rel="noopener">Watch on YouTube</a></figcaption></figure></div>
       </div>
     </section>
 
@@ -413,6 +423,7 @@
             <li><a href="https://www.hlemarine.sg/">hlemarine.sg</a></li>
             <li><a href="https://www.hlemarine.sg/marine-lounge">Marine Lounge</a></li>
             <li><a href="https://www.hlemarine.sg/blog">Blog</a></li>
+            <li><a href="/services/">Services</a></li>
             <li><a href="/resources/">Resources</a></li>
             <li><a href="/careers/">Careers</a></li>
           </ul>
@@ -450,6 +461,9 @@
     var rail=d.getElementById('rail');
     d.querySelectorAll('[data-rail]').forEach(function(b){b.addEventListener('click',function(){rail.scrollBy({left:+b.dataset.rail*330,behavior:'smooth'})})});
   })();
+  </script>
+  <script>
+  document.addEventListener('click',function(e){var b=e.target.closest('.vplay');if(!b)return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label').replace('Play video: ','');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.className='vframe';b.replaceWith(f)});
   </script>
 </body>
 </html>
