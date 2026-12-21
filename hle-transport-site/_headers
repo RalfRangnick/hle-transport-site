@@ -4,7 +4,10 @@
   X-Frame-Options: SAMEORIGIN
 
 /styles.css
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=0, must-revalidate
 
-/favicon.svg
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/images/*
   Cache-Control: public, max-age=604800
